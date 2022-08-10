@@ -120,7 +120,7 @@ into another buffer that is then "decoded" into the in-memory representation. So
 accessed, the entire message must still be copied and decoded. Compare this to the C-Struct approach
 where we know the layout ahead of time, and if just 1 field is required, only those bytes must be eg:
 copied into a register. Please note that this is an implementation detail, not a fundamental requirement
-of ProtoJIT's model, and a proposal for a zero-copy API has been documented in #96.
+of ProtoJIT's model, and a proposal for a zero-copy API has been documented in [#96](https://github.com/oldmission/protojit/issues/96#issuecomment-1191665511).
 
 When processing Zstd-compressed data (consuming buffers output by Zstd's streaming decompression
 interface), the results are much closer in absolute terms because the runtime is dominated by
